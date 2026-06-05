@@ -1,3 +1,5 @@
+export const GITHUB_URL = "https://github.com/ParishaDahiya";
+
 export const personalInfo = {
   name: "Parisha",
   title: "Computer Science Engineering Student",
@@ -7,8 +9,9 @@ export const personalInfo = {
   email: "parishadahiya2005@gmail.com",
   phone: "+91-9817282255",
   linkedin: "https://linkedin.com/in/parisha-dahiya-7b185328a",
-  github: "https://github.com/ParishaDahiya",
-  resumeUrl: "/assets/resume.pdf",
+  github: GITHUB_URL,
+  profileImage: "/assets/profile-photo.png",
+  resumeUrl: "/assets/Parisha_CV.pdf",
 };
 
 export const rotatingTitles = [
@@ -77,7 +80,7 @@ export const projects = [
       "Built an AI chatbot using Python, Flask, NLP, SQLite, and REST APIs to automate college assistance and improve student query resolution.",
     tech: ["Python", "Flask", "NLP", "SQLite", "REST APIs", "Git"],
     image: "/assets/projects/aicademy.svg",
-    github: "https://github.com/ParishaDahiya",
+    github: GITHUB_URL,
     demo: "#",
     theme: "ai",
   },
@@ -88,7 +91,7 @@ export const projects = [
       "Developed an Indian Sign Language interpreter using MediaPipe and OpenCV integrated with sentiment analysis and multilingual transcription.",
     tech: ["Python", "OpenCV", "MediaPipe", "NLP", "LSTM", "Transformers"],
     image: "/assets/projects/sign-language.svg",
-    github: "https://github.com/ParishaDahiya",
+    github: GITHUB_URL,
     demo: "#",
     theme: "vision",
   },
@@ -99,7 +102,7 @@ export const projects = [
       "Responsive informational website built using HTML, CSS, and JavaScript with structured navigation and optimized user experience.",
     tech: ["HTML", "CSS", "JavaScript"],
     image: "/assets/projects/haryana.svg",
-    github: "https://github.com/ParishaDahiya",
+    github: GITHUB_URL,
     demo: "#",
     theme: "web",
   },

@@ -34,10 +34,10 @@ export function Hero() {
             <div className="relative w-48 h-48 md:w-56 md:h-56 rounded-full gradient-border p-1 glow-primary">
               <div className="w-full h-full rounded-full overflow-hidden bg-card relative">
                 <Image
-                  src="/assets/profile-placeholder.svg"
+                  src={personalInfo.profileImage}
                   alt={`${personalInfo.name} profile photo`}
                   fill
-                  className="object-cover"
+                  className="object-cover object-top"
                   priority
                 />
               </div>
