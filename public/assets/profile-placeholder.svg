@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#1E293B"/>
+  <circle cx="200" cy="160" r="80" fill="url(#bg)" opacity="0.3"/>
+  <circle cx="200" cy="150" r="70" fill="#334155"/>
+  <ellipse cx="200" cy="280" rx="90" ry="60" fill="#334155"/>
+  <text x="200" y="380" text-anchor="middle" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="14">Profile Photo</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <rect width="800" height="400" fill="#0F172A"/>
+  <circle cx="400" cy="180" r="80" stroke="#8B5CF6" stroke-width="3" fill="none"/>
+  <circle cx="370" cy="170" r="8" fill="#06B6D4"/>
+  <circle cx="430" cy="170" r="8" fill="#06B6D4"/>
+  <path d="M370 200 Q400 230 430 200" stroke="#8B5CF6" stroke-width="3" fill="none"/>
+  <rect x="100" y="280" width="600" height="60" rx="8" fill="#1E293B" stroke="#334155"/>
+  <text x="400" y="50" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="16">Sign Language + Sentiment</text>
+  <text x="400" y="380" text-anchor="middle" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="14">Computer Vision Project</text>
+</svg>
